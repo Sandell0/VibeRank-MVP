@@ -149,7 +149,7 @@ def report_set(label: str, entries: dict, reads: dict[str, float]) -> None:
             line += ")"
         print(line)
     elif len(reads) >= 5:
-        print(f"    within-set LOO MAE: {mae(list(reads)):.0f}  (small n, indicative only)")
+        print(f"    within-set LOO MAE: {mae(list(reads)):.0f}")
     if len(frontier) >= 4:
         f_reads = [reads[n] for n in frontier]
         f_true = [truths[n] for n in frontier]
